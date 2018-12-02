@@ -26,5 +26,5 @@
 - [ ] combine labels into 'well known' labels
       e.g. building, architecture -> architecture
 
-- [ ] ? pub on github (new repo so has no keys)
+- [x] pub on github (new repo so has no keys)
 
