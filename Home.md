@@ -1,38 +1,43 @@
 # TODO
 
+## tech
+
 - [x] migrate old code to this repo
 
 - [x] add tslint rules from ban-snippets
 
 - [x] migrate JS to TS
 
-- [ ] add unit tests
+- [x] fix the github pages - only seems to have updated once - but IS re-generating locally ...
 
-- [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns
+- [x] pub on github (new repo so has no keys)
+
+- [ ] use await so that final report is AFTER all files/moving done
+
+- [ ] add more unit tests
+
+- [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
+
+- [ ] use moment.js for the 'next date', 'date range' handling? (CSV)
 
 ---
 
 - [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
 - then can remove isMovingToDir
 
-- [ ] use await so that final report is AFTER all files/moving done
-
 - [x] date -> year folder
 - [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
 
-mobile photos:
+---
+**mobile photos**
+
+- [ ] add width height, fileSize (humanize somehow...)
+
 - [ ] geo locate for each date -> city (see LW 1)
 
 - [x] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
 
-- [ ] add width height, fileSize
-
-- [ ] fix the github pages - only seems to have updated once - but IS re-generating locally ...
-
 ---
-
 - [ ] combine labels into 'well known' labels
       e.g. building, architecture -> architecture
-
-- [x] pub on github (new repo so has no keys)
 
