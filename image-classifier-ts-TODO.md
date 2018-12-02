@@ -1,8 +1,8 @@
-- [ ] migrate old code to this repo
+- [x] migrate old code to this repo
 
-- [ ] add tslint rules from ban-snippets
+- [x] add tslint rules from ban-snippets
 
-- [ ] migrate JS to TS
+- [x] migrate JS to TS
 
 - [ ] add unit tests
 
