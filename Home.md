@@ -20,10 +20,14 @@
 - [x] date -> year folder
 - [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
 
+mobile photos:
 - [ ] geo locate for each date -> city (see LW 1)
-- [ ] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
+
+- [x] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
 
 - [ ] add width height, fileSize
+
+- [ ] fix the github pages - only seems to have updated once - but IS re-generating locally ...
 
 ---
 
