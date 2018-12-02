@@ -8,17 +8,17 @@
 
 - [ ] add unit tests
 
-- [ ] up the code coverage limit!
+- [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns
 
 ---
 
-- [ ] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
+- [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
 - then can remove isMovingToDir
 
 - [ ] use await so that final report is AFTER all files/moving done
 
-- [ ] date -> year folder
-- [ ] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
+- [x] date -> year folder
+- [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
 
 - [ ] geo locate for each date -> city (see LW 1)
 - [ ] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
