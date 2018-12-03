@@ -1,6 +1,7 @@
 # TODO
 
-## tech
+---
+**tech**
 
 - [x] migrate old code to this repo
 
@@ -23,6 +24,7 @@
 - [ ] ?fork the starter kit for future use
 
 ---
+**features**
 
 - [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
 - then can remove isMovingToDir
@@ -44,6 +46,8 @@
 - [ ] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
 
 ---
-- [ ] combine labels into 'well known' labels
+**future**
+
+- [ ] ? combine labels into 'well known' labels
       e.g. building, architecture -> architecture
 
