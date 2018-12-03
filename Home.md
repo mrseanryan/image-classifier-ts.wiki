@@ -25,9 +25,9 @@
 
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
 
-- [ ] ?use moment.js for the 'next date', 'date range' handling? (CSV)
+- [ ] ? use moment.js for the 'next date', 'date range' handling ? (CSV)
 
-- [ ] ?fork the starter kit for future use
+- [ ] ? fork the starter kit for future use
 
 ---
 **features**
