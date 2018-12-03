@@ -13,6 +13,10 @@
 
 - [x] pub on github (new repo so has no keys)
 
+- [ ] !! Fix tests - see below 
+
+- [ ] rebase greenkeeper branch, merge
+
 - [ ] use await so that final report is AFTER all files/moving done
 
 - [ ] add more unit tests
@@ -36,7 +40,7 @@
 
 - [ ] add width height, fileSize (humanize somehow...)
 
-- [ ] try to first parse date from filename - momentjs? could be US or UK
+- [ ] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
 ---
 **mobile photos**
