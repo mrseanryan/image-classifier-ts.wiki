@@ -13,9 +13,11 @@
 
 - [x] pub on github (new repo so has no keys)
 
-- [ ] !! Fix tests - see below 
+- [x] !! Fix tests - see below 
 
-- [ ] rebase greenkeeper branch, merge
+- [x] rebase greenkeeper branch, merge
+
+- [ ] ? merge greenkeeper branches, re-yarn
 
 - [ ] use await so that final report is AFTER all files/moving done
 
@@ -23,7 +25,7 @@
 
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
 
-- [ ] use moment.js for the 'next date', 'date range' handling? (CSV)
+- [ ] ?use moment.js for the 'next date', 'date range' handling? (CSV)
 
 - [ ] ?fork the starter kit for future use
 
@@ -40,12 +42,14 @@
 
 - [ ] add width height, fileSize (humanize somehow...)
 
-- [ ] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
+- [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
 ---
 **mobile photos**
 
-- [ ] extract exif data
+- [x] extract exif data
+
+if no CSV file:
 - [ ] geo locate for each date -> city (see LW 1)
 - [ ] pop the csv file if not already there
 
