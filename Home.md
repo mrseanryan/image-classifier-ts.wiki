@@ -20,6 +20,8 @@
 
 - [ ] use moment.js for the 'next date', 'date range' handling? (CSV)
 
+- [ ] ?fork the starter kit for future use
+
 ---
 
 - [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
@@ -27,6 +29,8 @@
 
 - [x] date -> year folder
 - [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
+
+- [ ] remove the label filter on nature, fauna as not clear it's an improvement 
 
 - [ ] add width height, fileSize (humanize somehow...)
 
