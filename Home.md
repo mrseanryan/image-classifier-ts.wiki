@@ -41,9 +41,11 @@
 ---
 **mobile photos**
 
+- [ ] extract exif data
 - [ ] geo locate for each date -> city (see LW 1)
+- [ ] pop the csv file if not already there
 
-- [ ] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
+- [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
 
 ---
 **future**
