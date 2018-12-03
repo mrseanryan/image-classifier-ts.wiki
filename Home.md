@@ -50,7 +50,7 @@
 - [x] extract exif data
 
 if no CSV file:
-- [ ] geo locate for each date -> city (see LW 1)
+- [ ] geo locate for each date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
 - [ ] pop the csv file if not already there
 
 - [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
