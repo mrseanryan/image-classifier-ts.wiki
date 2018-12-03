@@ -28,14 +28,16 @@
 - [x] date -> year folder
 - [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
 
+- [ ] add width height, fileSize (humanize somehow...)
+
+- [ ] try to first parse date from filename - momentjs? could be US or UK
+
 ---
 **mobile photos**
 
-- [ ] add width height, fileSize (humanize somehow...)
-
 - [ ] geo locate for each date -> city (see LW 1)
 
-- [x] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
+- [ ] up output path format: {year}/{city}/{topLabel}/{combinedLabels}--{filename}
 
 ---
 - [ ] combine labels into 'well known' labels
