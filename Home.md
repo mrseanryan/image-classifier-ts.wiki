@@ -55,10 +55,13 @@
 
 - [ ] add option pathToLocationsCsv=x
 then camera photos can make use of locations from mobile
+- path defaults to imgDir/x.csv
 
-if no CSV file:
-- [ ] geo locate for each date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
-- [ ] pop a local csv file if not already there
+Create/Update CSV file:
+- [ ] geo locate for each missing date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
+- [ ] pop csv file if not already there
+- [ ] add option locationFormat={city}({country})
+- [ ] image no location and filename format has location -> do NOT move the file, as can retry later
 
 - [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
 
