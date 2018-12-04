@@ -19,7 +19,7 @@
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
-- [ ] refactor out funs from imgCsfr
+- [ ] extract out funs from imgCsfr
 
 - [ ] extract file moving to imgClsfrAndMover
 
