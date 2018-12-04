@@ -19,6 +19,10 @@
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
+- [ ] refactor out funs from imgCsfr
+
+- [ ] extract file moving to imgClsfrAndMover
+
 - [ ] use await so that final report is AFTER all files/moving done
 
 - [ ] add more unit tests
@@ -49,9 +53,12 @@
 
 - [x] extract exif data
 
+- [ ] add option pathToLocationsCsv=x
+then camera photos can make use of locations from mobile
+
 if no CSV file:
 - [ ] geo locate for each date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
-- [ ] pop the csv file if not already there
+- [ ] pop a local csv file if not already there
 
 - [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
 
