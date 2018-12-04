@@ -53,9 +53,11 @@
 
 - [x] extract exif data
 
-- [ ] add option pathToLocationsCsv=x
+- [ ] ? add option pathToLocationsCsv=x
 then camera photos can make use of locations from mobile
 - path defaults to imgDir/x.csv
+
+- [ ] 2-pass: extract locations, classify
 
 Create/Update CSV file:
 - [ ] geo locate for each missing date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
