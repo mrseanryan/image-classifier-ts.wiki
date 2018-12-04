@@ -17,6 +17,8 @@
 
 - [x] rebase greenkeeper branch, merge
 
+- [ ] git push hook - npm test:prod
+
 - [ ] ? merge greenkeeper branches, re-yarn
 
 - [ ] extract out funs from imgCsfr
