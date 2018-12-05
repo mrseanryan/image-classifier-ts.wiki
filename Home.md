@@ -21,11 +21,11 @@
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
-- [ ] extract out funs from imgCsfr
+- [x] extract out funs from imgCsfr
 
 - [ ] extract file moving to imgClsfrAndMover
 
-- [ ] use await so that final report is AFTER all files/moving done
+- [x] use await so that final report is AFTER all files/moving done
 
 - [ ] add more unit tests
 
