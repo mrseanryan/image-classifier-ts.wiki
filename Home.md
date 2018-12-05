@@ -17,7 +17,7 @@
 
 - [x] rebase greenkeeper branch, merge
 
-- [ ] git push hook - npm test:prod
+- [x] git push hook - npm test:prod
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
@@ -30,6 +30,7 @@
 - [ ] add more unit tests
 
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
+- [ ] add back the coveralls badge (see commit of 5 Dec 2018)
 
 - [ ] ? use moment.js for the 'next date', 'date range' handling ? (CSV)
 
@@ -59,7 +60,9 @@
 then camera photos can make use of locations from mobile
 - path defaults to imgDir/x.csv
 
-- [ ] 2-pass: extract locations, classify
+- [ ] 2-pass: extract locations, classify (use files to co-ordinate which allows user input)
+- [ ] add file mapFilenameToLocation.csv - to avoid double geo lookup
+- [ ] use file mapFilenameToLocation.csv - to create/update mapDateToLocation.csv file
 
 Create/Update CSV file:
 - [ ] geo locate for each missing date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
