@@ -60,6 +60,8 @@
 then camera photos can make use of locations from mobile
 - path defaults to imgDir/x.csv
 
+- make geo api optional - else is breaking change!
+
 - [ ] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
 - [ ] add file mapFilenameToLocation.auto.csv - to avoid double geo lookup
 - [ ] use file mapFilenameToLocation.auto.csv - to then *create* mapDateToLocation.auto.csv file
