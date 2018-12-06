@@ -62,11 +62,13 @@ then camera photos can make use of locations from mobile
 
 - [ ] 2-pass: extract locations, classify (use files to co-ordinate which allows user input)
 - [ ] add file mapFilenameToLocation.csv - to avoid double geo lookup
-- [ ] use file mapFilenameToLocation.csv - to create/update mapDateToLocation.csv file
+- [ ] use file mapFilenameToLocation.auto.csv - to help *create* mapDateToLocation.auto.csv file
 
 Create/Update CSV file:
+- manual file is separate. So auto files are x.*auto*.csv 
 - [ ] geo locate for each missing date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
-- [ ] pop csv file if not already there
+- [ ] always *create* mapDateToLocation.auto.csv file
+- [ ] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
 - [ ] add option locationFormat={city}({country})
 - [ ] image no location and filename format has location -> do NOT move the file, as can retry later
 
