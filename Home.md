@@ -60,9 +60,9 @@
 then camera photos can make use of locations from mobile
 - path defaults to imgDir/x.csv
 
-- [ ] 2-pass: extract locations, classify (use files to co-ordinate which allows user input)
+- [ ] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
 - [ ] add file mapFilenameToLocation.auto.csv - to avoid double geo lookup
-- [ ] use file mapFilenameToLocation.auto.csv - to help *create* mapDateToLocation.auto.csv file
+- [ ] use file mapFilenameToLocation.auto.csv - to then *create* mapDateToLocation.auto.csv file
 
 Create/Update CSV file:
 - manual file is separate. So auto files are x.*auto*.csv 
