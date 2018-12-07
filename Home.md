@@ -27,6 +27,8 @@
 
 - [x] use await so that final report is AFTER all files/moving done
 
+- [ ] write detailed output to logfile - log4net like auto new files per day
+
 - [ ] add more unit tests
 
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
@@ -79,6 +81,9 @@ Create/Update CSV file:
 ---
 **future**
 
+- detect blurry images
+- detect dark photos
+- face detection 
+
 - [ ] ? combine labels into 'well known' labels
       e.g. building, architecture -> architecture
-
