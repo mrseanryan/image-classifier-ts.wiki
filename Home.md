@@ -53,6 +53,8 @@
 
 - [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
+- [ ] enable reuse by making moving be optional. unit test getting props of dir
+
 ---
 **mobile photos**
 
@@ -62,15 +64,15 @@
 then camera photos can make use of locations from mobile
 - path defaults to imgDir/x.csv
 
-- make geo api optional - else is breaking change!
+- [ ] make geo api optional - else is breaking change!
 
 - [ ] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
-- [ ] add file mapFilenameToLocation.auto.csv - to avoid double geo lookup
+- [ ] add/append file mapFilenameToLocation.auto.csv - to avoid repeated geo lookup
 - [ ] use file mapFilenameToLocation.auto.csv - to then *create* mapDateToLocation.auto.csv file
 
 Create/Update CSV file:
 - manual file is separate. So auto files are x.*auto*.csv 
-- [ ] geo locate for each missing date -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
+- [ ] geo locate for each file not in  mapDateToLocation.auto.csv -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
 - [ ] always *create* mapDateToLocation.auto.csv file
 - [ ] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
 - [ ] add option locationFormat={city}({country})
