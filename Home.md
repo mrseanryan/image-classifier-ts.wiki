@@ -25,7 +25,7 @@
 
 - [x] extract out funs from imgCsfr
 
-- [ ] extract file moving to imgClsfrAndMover
+- [x] extract file moving to imgClsfrAndMover
 
 - [x] use await so that final report is AFTER all files/moving done
 
@@ -51,7 +51,9 @@
 
 - [x] remove the label filter on nature, fauna as not clear it's an improvement 
 
-- [ ] add width height, fileSize (humanize somehow...) - from vision api?
+- [x] add fileSize (humanize somehow...)
+
+- [ ] add width height (px)
 
 - [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
