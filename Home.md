@@ -64,24 +64,32 @@
 then camera photos can make use of locations from mobile
 - path defaults to imgDir/x.csv
 
+## BEGIN geo
+
 - [ ] make geo api optional - else is breaking change!
 
-- [ ] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
-- [ ] add/append file mapFilenameToLocation.auto.csv - to avoid repeated geo lookup
-- [ ] use file mapFilenameToLocation.auto.csv - to then *create* mapDateToLocation.auto.csv file
+- manual CSV file is separate. So auto files are x.*auto*.csv 
 
-Create/Update CSV file:
-- manual file is separate. So auto files are x.*auto*.csv 
-- [ ] geo locate for each file not in  mapDateToLocation.auto.csv -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
-- vision api has geo via includeGeoResults - but want to extract for non-mobile photos
-- [ ] always *create* mapDateToLocation.auto.csv file
+- [ ] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
+
+1. extract locations:
+for each file that has geo:
+- reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
+- city, country
+- [ ] *create* mapFileNameToLocation.auto.csv file
+- [ ] *create* mapDateToLocation.auto.csv file
+
+file moving:
 - [ ] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
 - [ ] add option locationFormat={city}({country})
 - [ ] image no location and filename format has location -> do NOT move the file, as can retry later
 
+## END geo
+
 - [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
 
 ---
+**image quality filter**
 
 - try poor quality images for labels:
 Under exposed, over exposed, out of focus
