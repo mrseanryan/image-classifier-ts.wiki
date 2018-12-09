@@ -93,6 +93,8 @@ file moving:
 ---
 **image quality filter**
 
+- separate project? and re-use here
+
 [fail] - try poor quality images for labels:
 - Google Vision does not support - only negative label seen is 'haze'
 
@@ -103,6 +105,13 @@ file moving:
 - face detection - face out of frame, not horizontal
 
 (see crafting)
+
+---
+**add more Vision API results**
+
+[ ] - imageProperties
+[ ] - landmarkDetection
+[ ] - logoDetection
 
 ---
 **future**
