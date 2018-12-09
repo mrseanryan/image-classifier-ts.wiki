@@ -49,7 +49,7 @@
 
 - [x] remove the label filter on nature, fauna as not clear it's an improvement 
 
-- [ ] add width height, fileSize (humanize somehow...)
+- [ ] add width height, fileSize (humanize somehow...) - from vision api?
 
 - [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
@@ -81,6 +81,10 @@ Create/Update CSV file:
 
 - [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
 
+---
+
+- try poor quality images for labels:
+Under exposed, over exposed, out of focus
 ---
 **future**
 
