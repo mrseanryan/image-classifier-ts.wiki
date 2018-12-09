@@ -29,9 +29,13 @@
 
 - [x] use await so that final report is AFTER all files/moving done
 
-- [ ] write detailed output to logfile - log4net like auto new files per day
+- [ ] hide/move detailed output - ? to logfile - log4net like auto new files per day
 
 - [ ] add more unit tests
+
+- mock out the moving
+- mock out the vision API
+- mock out the geo API
 
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
 - [ ] add back the coveralls badge (see commit of 5 Dec 2018)
