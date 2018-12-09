@@ -29,6 +29,9 @@
 
 - [x] use await so that final report is AFTER all files/moving done
 
+- [ ] add dead code tslint - also in tslint ban, tslint-folders
+https://eslint.org/docs/rules/no-unused-vars
+
 - [ ] (BREAKING CHANGE) use same ENV var for the Vision API as the GeoCoding - then is simpler to setup
 
 - [ ] hide/move detailed output - ? to logfile - log4net like auto new files per day
@@ -63,7 +66,11 @@
 
 - [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
-- [ ] enable reuse by making moving be optional. unit test getting props of dir
+- [x] enable reuse by making moving be optional
+
+- [ ] test, expose as library
+
+- [ ] unit test getting props of dir
 
 ---
 **mobile photos**
@@ -76,23 +83,23 @@ then camera photos can make use of locations from mobile
 
 ## BEGIN geo
 
-- [ ] make geo api optional - else is breaking change!
+- [x] make geo api optional - else is breaking change!
 
 - manual CSV file is separate. So auto files are x.*auto*.csv 
 
-- [ ] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
+- [x] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
 
 1. extract locations:
 for each file that has geo:
 - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
 - city, country
-- [ ] *create* mapFileNameToLocation.auto.csv file
+- ~~*create* mapFileNameToLocation.auto.csv file~~
 - [ ] *create* mapDateToLocation.auto.csv file
 
 file moving:
 - [ ] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
 - [ ] add option locationFormat={city}({country})
-- [ ] image no location and filename format has location -> do NOT move the file, as can retry later
+- [x] image no location and filename format has location -> do NOT move the file, as can retry later
 
 ## END geo
 
