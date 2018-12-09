@@ -3,6 +3,8 @@
 ---
 **tech**
 
+- [ ] reduce npm package size! (do not publish testData)
+
 - [x] migrate old code to this repo
 
 - [x] add tslint rules from ban-snippets
