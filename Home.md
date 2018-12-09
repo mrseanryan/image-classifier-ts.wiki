@@ -73,6 +73,7 @@ then camera photos can make use of locations from mobile
 Create/Update CSV file:
 - manual file is separate. So auto files are x.*auto*.csv 
 - [ ] geo locate for each file not in  mapDateToLocation.auto.csv -> city - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
+- vision api has geo via includeGeoResults - but want to extract for non-mobile photos
 - [ ] always *create* mapDateToLocation.auto.csv file
 - [ ] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
 - [ ] add option locationFormat={city}({country})
