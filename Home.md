@@ -93,18 +93,19 @@ file moving:
 ---
 **image quality filter**
 
-- try poor quality images for labels:
-Under exposed, over exposed, out of focus
----
-**future**
-
-- detect blurry images
-- detect dark photos
-- face detection 
-
+[fail] - try poor quality images for labels:
 - Google Vision does not support - only negative label seen is 'haze'
 
+- detect out of focus (blurred) images
+- detect over exposed
+- detect under exposed
+
+- face detection - face out of frame, not horizontal
+
 (see crafting)
+
+---
+**future**
 
 - [ ] ? combine labels into 'well known' labels
       e.g. building, architecture -> architecture
