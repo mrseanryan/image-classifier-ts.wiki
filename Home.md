@@ -3,7 +3,7 @@
 ---
 **tech**
 
-- [ ] fix the npm package!
+- [x] fix the npm package! (was OK just needed a note)
 
 - [x] migrate old code to this repo
 
