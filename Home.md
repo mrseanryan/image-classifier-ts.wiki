@@ -102,5 +102,9 @@ Under exposed, over exposed, out of focus
 - detect dark photos
 - face detection 
 
+- Google Vision does not support - only negative label seen is 'haze'
+
+(see crafting)
+
 - [ ] ? combine labels into 'well known' labels
       e.g. building, architecture -> architecture
