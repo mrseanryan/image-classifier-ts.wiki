@@ -3,7 +3,7 @@
 ---
 **tech**
 
-- [ ] reduce npm package size! (do not publish testData)
+- [ ] fix the npm package!
 
 - [x] migrate old code to this repo
 
