@@ -29,6 +29,8 @@
 
 - [x] use await so that final report is AFTER all files/moving done
 
+- [ ] (BREAKING CHANGE) use same ENV var for the Vision API as the GeoCoding - then is simpler to setup
+
 - [ ] hide/move detailed output - ? to logfile - log4net like auto new files per day
 
 - [ ] add more unit tests
