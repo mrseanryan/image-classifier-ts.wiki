@@ -72,15 +72,14 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] test, expose as library
 
-- [ ] unit test getting props of dir
+- [ ] unit test getting props of dir images
 
 ---
 **mobile photos**
 
 - [x] extract exif data
 
-- [ ] ? add option pathToLocationsCsv=x
-then camera photos can make use of locations from mobile
+- n/a ~~add option pathToLocationsCsv=x then camera photos can make use of locations from mobile~~
 - path defaults to imgDir/x.csv
 
 ## BEGIN geo
@@ -96,12 +95,14 @@ for each file that has geo:
 - reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
 - city, country
 - ~~*create* mapFileNameToLocation.auto.csv file~~
-- [ ] *create* mapDateToLocation.auto.csv file
+- [x] *create* mapDateToLocation.auto.csv file
 
 file moving:
-- [ ] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
-- [ ] add option locationFormat={city}({country})
+- [x] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
+- [x] add option locationFormat={city}({country})
 - [x] image no location and filename format has location -> do NOT move the file, as can retry later
+
+- [ ] output count of images actually moved
 
 ## END geo
 
@@ -110,7 +111,7 @@ file moving:
 ---
 **image quality filter**
 
-- separate project? and re-use here
+- separate project! re-use here
 
 [fail] - try poor quality images for labels:
 - Google Vision does not support - only negative label seen is 'haze'
