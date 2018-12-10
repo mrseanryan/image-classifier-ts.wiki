@@ -102,7 +102,7 @@ file moving:
 - [x] add option locationFormat={city}({country})
 - [x] image no location and filename format has location -> do NOT move the file, as can retry later
 
-- [ ] output count of images actually moved
+- [x] output count of images actually moved
 
 ## END geo
 
