@@ -127,9 +127,9 @@ file moving:
 ---
 **add more Vision API results**
 
-[ ] - imageProperties
-[ ] - landmarkDetection
-[ ] - logoDetection
+- [ ] imageProperties
+- [ ] landmarkDetection
+- [ ] logoDetection
 
 ---
 **future**
