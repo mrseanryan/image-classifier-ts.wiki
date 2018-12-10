@@ -45,6 +45,8 @@ https://eslint.org/docs/rules/no-unused-vars
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
 - [ ] add back the coveralls badge (see commit of 5 Dec 2018)
 
+- [ ] try move to `exif-reader` as is MIT - see https://github.com/lovell/sharp
+
 - [ ] ? use moment.js for the 'next date', 'date range' handling ? (CSV)
 
 - [ ] ? fork the starter kit for future use
