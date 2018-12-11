@@ -37,6 +37,8 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] release geoCoding
 
+- [ ] add -replaceOnMove to allow overwriting
+
 - [ ] add width height (px)
 
 - [ ] add -parallel for performance
