@@ -39,7 +39,7 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] add -replaceOnMove to allow overwriting
 
-- [ ] add width height (px)
+- [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
 - [ ] add -parallel for performance
 
