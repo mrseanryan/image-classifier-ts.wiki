@@ -5,7 +5,7 @@
 - [ ] make a done page
 
 ---
-**tech**
+## tech
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
@@ -35,7 +35,7 @@ https://eslint.org/docs/rules/no-unused-vars
 - [ ] ? fork the starter kit for future use
 
 ---
-**features**
+## features
 
 - [ ] add width height (px)
 
@@ -46,14 +46,14 @@ https://eslint.org/docs/rules/no-unused-vars
 - [ ] unit test getting props of dir images
 
 ---
-**mobile photos**
+## mobile photos
 
 - [x] extract exif data
 
 - n/a ~~add option pathToLocationsCsv=x then camera photos can make use of locations from mobile~~
 - path defaults to imgDir/x.csv
 
-## BEGIN geo
+### BEGIN geo
 
 - [x] make geo api optional - else is breaking change!
 
@@ -75,12 +75,12 @@ file moving:
 
 - [x] output count of images actually moved
 
-## END geo
+### END geo
 
 - [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
 
 ---
-**image quality filter**
+## image quality filter
 
 - separate project! re-use here
 
@@ -96,14 +96,14 @@ file moving:
 (see crafting)
 
 ---
-**add more Vision API results**
+## add more Vision API results
 
 - [ ] imageProperties
 - [ ] landmarkDetection
 - [ ] logoDetection
 - [ ] ? face detection
 ---
-**future**
+## future
 
 - [ ] ? combine labels into 'well known' labels
       e.g. building, architecture -> architecture
