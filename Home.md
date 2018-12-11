@@ -35,9 +35,9 @@ https://eslint.org/docs/rules/no-unused-vars
 ---
 ## features
 
-- [ ] release geoCoding
+- [x] release geoCoding
 
-- [ ] add -replaceOnMove to allow overwriting
+- [x] add -replaceOnMove to control overwriting
 
 - [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
