@@ -29,7 +29,7 @@
 - [x] use await so that final report is AFTER all files/moving done
 
 ---
-**features**
+## Features
 
 - [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
 - then can remove isMovingToDir
