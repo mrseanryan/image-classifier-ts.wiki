@@ -37,22 +37,6 @@ https://eslint.org/docs/rules/no-unused-vars
 ---
 **features**
 
-- [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
-- then can remove isMovingToDir
-
-- [x] date -> year folder
-- [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
-
-- [x] remove the label filter on nature, fauna as not clear it's an improvement 
-
-- [x] add fileSize (humanize somehow...)
-
-- [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
-
-- [x] enable reuse by making moving be optional
-
----
-
 - [ ] add width height (px)
 
 - [ ] add -parallel for performance
@@ -117,7 +101,7 @@ file moving:
 - [ ] imageProperties
 - [ ] landmarkDetection
 - [ ] logoDetection
-
+- [ ] ? face detection
 ---
 **future**
 
