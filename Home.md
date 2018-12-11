@@ -9,12 +9,6 @@
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
-- [x] extract out funs from imgCsfr
-
-- [x] extract file moving to imgClsfrAndMover
-
-- [x] use await so that final report is AFTER all files/moving done
-
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
 https://eslint.org/docs/rules/no-unused-vars
 
@@ -27,9 +21,9 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] add more unit tests
 
-- mock out the moving
-- mock out the vision API
-- mock out the geo API
+- [ ] mock out the moving
+- [ ] mock out the vision API
+- [ ] mock out the geo API
 
 - [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
 - [ ] add back the coveralls badge (see commit of 5 Dec 2018)
