@@ -44,3 +44,40 @@
 - [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
 - [x] enable reuse by making moving be optional
+
+---
+## mobile photos
+
+- [x] extract exif data
+
+- n/a ~~add option pathToLocationsCsv=x then camera photos can make use of locations from mobile~~
+- path defaults to imgDir/x.csv
+
+### BEGIN geo
+
+- [x] make geo api optional - else is breaking change!
+
+- manual CSV file is separate. So auto files are x.*auto*.csv 
+
+- [x] 2-pass: 1. extract locations, 2. classify (use files to co-ordinate which allows user input)
+
+1. extract locations:
+for each file that has geo:
+- reverse lookup via [Google Cloud API](https://developers.google.com/maps/documentation/geocoding/start)
+- city, country
+- ~~*create* mapFileNameToLocation.auto.csv file~~
+- [x] *create* mapDateToLocation.auto.csv file
+
+file moving:
+- [x] for filename location use file mapFilenameToLocation.auto.csv then manual file mapDateToLocation.csv then mapDateToLocation.auto.csv  
+- [x] add option locationFormat={city}({country})
+- [x] image no location and filename format has location -> do NOT move the file, as can retry later
+
+- [x] output count of images actually moved
+
+### END geo
+
+- [x] up output path format: {year}/{location}/{topLabel}/{combinedLabels}--{filename}
+
+---
+
