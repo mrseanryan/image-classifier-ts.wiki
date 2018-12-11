@@ -36,7 +36,10 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] (BREAKING CHANGE) use same ENV var for the Vision API as the GeoCoding - then is simpler to setup
 
-- [ ] hide/move detailed output - ? to logfile - log4net like auto new files per day
+- [ ] hide/move detailed output -verbose via IOutputter
+- ? to logfile - log4net like auto new files per day
+
+- [ ] -version and in usage
 
 - [ ] add more unit tests
 
@@ -66,11 +69,15 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [x] add fileSize (humanize somehow...)
 
-- [ ] add width height (px)
-
 - [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
 
 - [x] enable reuse by making moving be optional
+
+---
+
+- [ ] add width height (px)
+
+- [ ] add -parallel for performance
 
 - [ ] test, expose as library
 
