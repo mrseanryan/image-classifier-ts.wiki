@@ -27,3 +27,20 @@
 - [x] extract file moving to imgClsfrAndMover
 
 - [x] use await so that final report is AFTER all files/moving done
+
+---
+**features**
+
+- [x] add arg for the output path format: {topLabel}/{combinedLabels}--{filename}
+- then can remove isMovingToDir
+
+- [x] date -> year folder
+- [x] up output path format: {year}/{topLabel}/{combinedLabels}--{filename}
+
+- [x] remove the label filter on nature, fauna as not clear it's an improvement 
+
+- [x] add fileSize (humanize somehow...)
+
+- [x] !! Fixes tests - try to first parse date from filename - momentjs? could be US or UK
+
+- [x] enable reuse by making moving be optional
