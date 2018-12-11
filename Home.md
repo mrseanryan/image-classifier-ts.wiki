@@ -1,5 +1,7 @@
 # TODO
 
+- [ ] make a done page
+
 ---
 **tech**
 
