@@ -2,6 +2,8 @@
 
 # Done
 
+- [x] make a done page
+
 ## tech
 
 - [x] fix the npm package! (was OK just needed a note)
