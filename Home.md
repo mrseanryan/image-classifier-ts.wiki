@@ -41,6 +41,8 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
+- [ ] add bin so is simpler to execute - just a bin like dist? - ref `https://github.com/image-size/image-size`
+
 - [ ] add -parallel for performance
 
 - [ ] test, expose as library
