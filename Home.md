@@ -10,6 +10,8 @@
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
 https://eslint.org/docs/rules/no-unused-vars
 
+- [ ] ?reduce dependencies by relying on rollup - but could be fragile, hard to test...
+
 - [ ] (BREAKING CHANGE) use same ENV var for the Vision API as the GeoCoding - then is simpler to setup
 
 - [ ] hide/move detailed output -verbose via IOutputter
