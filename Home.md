@@ -30,6 +30,11 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] try move to `exif-reader` as is MIT - see https://github.com/lovell/sharp
 
+- [ ] try args parser: https://www.npmjs.com/package/minimist
+
+- [ ] ? try snyk - vulnerability scanner
+https://snyk.io/test/github/inversify/InversifyJS
+
 - [ ] ? use moment.js for the 'next date', 'date range' handling ? (CSV)
 
 - [ ] ? fork the starter kit for future use
@@ -40,6 +45,8 @@ https://eslint.org/docs/rules/no-unused-vars
 - [x] release geoCoding
 
 - [x] add -replaceOnMove to control overwriting
+
+- [ ] readme - add 'Why?' section just after badges
 
 - [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
