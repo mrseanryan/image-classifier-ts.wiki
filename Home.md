@@ -14,8 +14,8 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] (BREAKING CHANGE) use same ENV var for the Vision API as the GeoCoding - then is simpler to setup
 
-- [ ] hide/move detailed output -verbose via IOutputter
-- ? to logfile - log4net like auto new files per day
+- [x] hide/move detailed output -verbose via IOutputter
+- n/a ~~to logfile - log4net like auto new files per day~~
 
 - [ ] -version and in usage
 
@@ -46,7 +46,7 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [x] add -replaceOnMove to control overwriting
 
-- [ ] readme - add 'Why?' section just after badges
+- [x] readme - add 'Why?' section just after badges
 
 - [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
