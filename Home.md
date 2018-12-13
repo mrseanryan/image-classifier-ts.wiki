@@ -56,10 +56,14 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 ---
 - [ ] test, expose as library
-- itest/libraryTestHarness to test consumption
+
 - need d files, entry point:
 ns ImageClassifierTs.processDirectory: p<Result[]>
 .processImagePath: p<Result>
+
+- [ ] itest/libraryTestHarness to test consumption as library
+
+- [ ] itest/cliTestHarness to test consumption as cli
 
 - [ ] unit test getting props of dir images
 
