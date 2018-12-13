@@ -63,6 +63,8 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
 
+https://medium.com/netscape/a-guide-to-create-a-nodejs-command-line-package-c2166ad0452e
+
 - [ ] global install -g
 
 ---
