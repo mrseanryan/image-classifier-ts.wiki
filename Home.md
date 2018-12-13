@@ -5,6 +5,8 @@
 ---
 ## tech
 
+- [ ] review: check are all thens followed by catch
+
 - [ ] ? merge greenkeeper branches, re-yarn
 
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
