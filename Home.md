@@ -59,7 +59,11 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] itest/cliTestHarness to test consumption as cli
 
-- [ ] set coverage to low, rollup to index.js
+- [ ] rename main.js to cli.js
+
+- [ ] look other repos?
+
+- [ ] set coverage to low, rollup to ?lib.js - but NOT include cli.js since want to expose as library
 
 - [ ] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
 
