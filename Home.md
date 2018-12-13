@@ -54,6 +54,7 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] add -parallel for performance
 
+---
 - [ ] test, expose as library
 - itest/libraryTestHarness to test consumption
 - need d files, entry point:
