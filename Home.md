@@ -5,6 +5,8 @@
 ---
 ## tech
 
+- [ ] -version and in usage
+
 - [ ] review: check are all thens followed by catch
 
 - [ ] ? merge greenkeeper branches, re-yarn
@@ -18,8 +20,6 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [x] hide/move detailed output -verbose via IOutputter
 - n/a ~~to logfile - log4net like auto new files per day~~
-
-- [ ] -version and in usage
 
 - [ ] add more unit tests
 
@@ -52,20 +52,27 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
-- [ ] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
-
 - [ ] add -parallel for performance
 
 ---
-- [ ] test, expose as library
+## improve cli
+
+- [ ] itest/cliTestHarness to test consumption as cli
+
+- [ ] set coverage to low, rollup to index.js
+
+- [ ] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
+
+- [ ] global install -g
+
+---
+## test, expose as library
 
 - need d files, entry point:
 ns ImageClassifierTs.processDirectory: p<Result[]>
 .processImagePath: p<Result>
 
 - [ ] itest/libraryTestHarness to test consumption as library
-
-- [ ] itest/cliTestHarness to test consumption as cli
 
 - [ ] unit test getting props of dir images
 
