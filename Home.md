@@ -90,9 +90,12 @@ ns ImageClassifierTs.processDirectory: p<Result[]>
 [fail] - try poor quality images for labels:
 - Google Vision does not support - only negative label seen is 'haze'
 
+- use crop suggestions (or regions) from Google Vision to focus the quality check
+
 - detect out of focus (blurred) images
 - detect over exposed
 - detect under exposed
+- low contrast
 
 - face detection - face out of frame, not horizontal
 
