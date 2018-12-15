@@ -9,9 +9,7 @@
 
 - [x] review: check are all thens followed by catch
 
-- [ ] try reduce install size (pkg size is ok)
-
-https://packagephobia.now.sh/result?p=image-classifier-ts
+- [ ] try reduce install size (pkg size is ok) - could read all except Google, sharp from the bundle
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
@@ -61,19 +59,19 @@ https://snyk.io/test/github/inversify/InversifyJS
 ---
 ## improve cli
 
-- [ ] itest/cliTestHarness to test consumption as cli
+- [x] itest/cliTestHarness to test consumption as cli
 
-- [ ] rename main.js to cli.js
+- n/a rename main.js to cli.js
 
-- [ ] look other repos?
+- [x] look other repos?
 
-- [ ] set coverage to low, rollup to ?lib.js - but NOT include cli.js since want to expose as library
+- n/a set coverage to low, rollup to ?lib.js - but NOT include cli.js since want to expose as library
 
-- [ ] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
+- [x] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
 
 https://medium.com/netscape/a-guide-to-create-a-nodejs-command-line-package-c2166ad0452e
 
-- [ ] global install -g
+- [x] global install -g
 
 ---
 ## test, expose as library
@@ -81,6 +79,7 @@ https://medium.com/netscape/a-guide-to-create-a-nodejs-command-line-package-c216
 - need d files, entry point:
 ns ImageClassifierTs.processDirectory: p<Result[]>
 .processImagePath: p<Result>
+- just use `DirectoryProcessor` ?
 
 - [ ] itest/libraryTestHarness to test consumption as library
 
