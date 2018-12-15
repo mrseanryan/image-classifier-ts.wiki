@@ -54,7 +54,7 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [x] readme - add 'Why?' section just after badges
 
-- [ ] add width height (px) - use `https://www.npmjs.com/package/image-size`
+- [x] add width height (px) - use `https://www.npmjs.com/package/image-size`
 
 - [ ] add -parallel for performance
 
