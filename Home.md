@@ -5,7 +5,7 @@
 ---
 ## tech
 
-- [ ] -version and in usage
+- n/a -version and in usage - could cause issues with cli, especially installed globally
 
 - [ ] review: check are all thens followed by catch
 
