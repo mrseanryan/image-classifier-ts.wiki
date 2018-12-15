@@ -9,6 +9,10 @@
 
 - [x] review: check are all thens followed by catch
 
+- [ ] try reduce install size (pkg size is ok)
+
+https://packagephobia.now.sh/result?p=image-classifier-ts
+
 - [ ] ? merge greenkeeper branches, re-yarn
 
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
