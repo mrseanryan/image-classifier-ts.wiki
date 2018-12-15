@@ -7,7 +7,7 @@
 
 - n/a -version and in usage - could cause issues with cli, especially installed globally
 
-- [ ] review: check are all thens followed by catch
+- [x] review: check are all thens followed by catch
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
