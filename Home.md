@@ -9,7 +9,7 @@
 
 - [x] review: check are all thens followed by catch
 
-- [ ] try reduce install size (pkg size is ok) - could read all except Google, sharp from the bundle
+- [ ] ? try reduce install size (pkg size is ok) - rollup can bundle all except Google, sharp
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
@@ -23,18 +23,9 @@ https://eslint.org/docs/rules/no-unused-vars
 - [x] hide/move detailed output -verbose via IOutputter
 - n/a ~~to logfile - log4net like auto new files per day~~
 
-- [ ] add more unit tests
-
-- [ ] mock out the moving
-- [ ] mock out the vision API
-- [ ] mock out the geo API
-
-- [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
-- [ ] add back the coveralls badge (see commit of 5 Dec 2018)
-
 - [ ] try move to `exif-reader` as is MIT - see https://github.com/lovell/sharp
 
-- [ ] try args parser: https://www.npmjs.com/package/minimist
+- [ ] try yargs parser
 
 - [ ] ? try snyk - vulnerability scanner
 https://snyk.io/test/github/inversify/InversifyJS
@@ -42,6 +33,20 @@ https://snyk.io/test/github/inversify/InversifyJS
 - [ ] ? use moment.js for the 'next date', 'date range' handling ? (CSV)
 
 - [ ] ? fork the starter kit for future use
+
+---
+## unit tests
+
+- [ ] add more unit tests
+
+- [ ] unit test getting props of dir images (the API used as a library)
+
+- [ ] mock out the moving
+- [ ] mock out the vision API
+- [ ] mock out the geo API
+
+- [ ] re-enable the code coverage in package.json - see coveragePathIgnorePatterns - 80% good enough
+- [ ] add back the coveralls badge (see commit of 5 Dec 2018)
 
 ---
 ## features
@@ -57,7 +62,7 @@ https://snyk.io/test/github/inversify/InversifyJS
 - [ ] add -parallel for performance
 
 ---
-## improve cli
+## [done] improve cli
 
 - [x] itest/cliTestHarness to test consumption as cli
 
@@ -74,18 +79,16 @@ https://medium.com/netscape/a-guide-to-create-a-nodejs-command-line-package-c216
 - [x] global install -g
 
 ---
-## test, expose as library
+## [done] test, expose as library
 
 - need d files, entry point:
 ns ImageClassifierTs.processDirectory: p<Result[]>
 .processImagePath: p<Result>
 - just use `DirectoryProcessor` ?
 
-- [ ] itest/libraryTestHarness to test consumption as library
+- [x] itest/libraryTestHarness to test consumption as library
 - get-images-by-label <dir> <labels>
 where labels is like: <label1,label2>
-
-- [ ] unit test getting props of dir images
 
 ---
 ## image quality filter
