@@ -30,6 +30,10 @@
 
 - [x] use await so that final report is AFTER all files/moving done
 
+- n/a -version and in usage - could cause issues with cli, especially installed globally
+
+- [x] review: check are all thens followed by catch
+
 ---
 ## Features
 
@@ -83,3 +87,41 @@ file moving:
 
 ---
 
+- [x] release geoCoding
+
+- [x] add -replaceOnMove to control overwriting
+
+- [x] readme - add 'Why?' section just after badges
+
+- [x] add width height (px) - use `https://www.npmjs.com/package/image-size`
+
+---
+## [done] improve cli
+
+- [x] itest/cliTestHarness to test consumption as cli
+
+- n/a rename main.js to cli.js
+
+- [x] look other repos?
+
+- n/a set coverage to low, rollup to ?lib.js - but NOT include cli.js since want to expose as library
+
+- [x] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
+
+https://medium.com/netscape/a-guide-to-create-a-nodejs-command-line-package-c2166ad0452e
+
+- [x] global install -g
+
+---
+## [done] test, expose as library
+
+- need d files, entry point:
+ns ImageClassifierTs.processDirectory: p<Result[]>
+.processImagePath: p<Result>
+- just use `DirectoryProcessor` ?
+
+- [x] itest/libraryTestHarness to test consumption as library
+- get-images-by-label <dir> <labels>
+where labels is like: <label1,label2>
+
+---
