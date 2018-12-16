@@ -5,10 +5,6 @@
 ---
 ## tech
 
-- n/a -version and in usage - could cause issues with cli, especially installed globally
-
-- [x] review: check are all thens followed by catch
-
 - [ ] ? try reduce install size (pkg size is ok) - rollup can bundle all except Google, sharp
 
 - [ ] ? merge greenkeeper branches, re-yarn
@@ -51,44 +47,9 @@ https://snyk.io/test/github/inversify/InversifyJS
 ---
 ## features
 
-- [x] release geoCoding
-
-- [x] add -replaceOnMove to control overwriting
-
-- [x] readme - add 'Why?' section just after badges
-
-- [x] add width height (px) - use `https://www.npmjs.com/package/image-size`
+- [ ] fix: in dryRun, the classifyAndMove phase always returns result count of 0 (important for use as library)
 
 - [ ] add -parallel for performance
-
----
-## [done] improve cli
-
-- [x] itest/cliTestHarness to test consumption as cli
-
-- n/a rename main.js to cli.js
-
-- [x] look other repos?
-
-- n/a set coverage to low, rollup to ?lib.js - but NOT include cli.js since want to expose as library
-
-- [x] add bin so is simpler to execute - just a folder like dist? - ref `https://github.com/image-size/image-size`
-
-https://medium.com/netscape/a-guide-to-create-a-nodejs-command-line-package-c2166ad0452e
-
-- [x] global install -g
-
----
-## [done] test, expose as library
-
-- need d files, entry point:
-ns ImageClassifierTs.processDirectory: p<Result[]>
-.processImagePath: p<Result>
-- just use `DirectoryProcessor` ?
-
-- [x] itest/libraryTestHarness to test consumption as library
-- get-images-by-label <dir> <labels>
-where labels is like: <label1,label2>
 
 ---
 ## image quality filter
