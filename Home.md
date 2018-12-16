@@ -51,6 +51,8 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] add -parallel for performance
 
+- [ ] add other image formats - especially TIFF
+
 ---
 ## image quality filter
 
