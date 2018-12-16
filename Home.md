@@ -82,6 +82,8 @@ ns ImageClassifierTs.processDirectory: p<Result[]>
 - just use `DirectoryProcessor` ?
 
 - [ ] itest/libraryTestHarness to test consumption as library
+- get-images-by-label <dir> <labels>
+where labels is like: <label1,label2>
 
 - [ ] unit test getting props of dir images
 
