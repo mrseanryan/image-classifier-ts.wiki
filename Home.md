@@ -5,6 +5,8 @@
 ---
 ## tech
 
+- [ ] test bash scripts on Linux - `ls -l` for Mac
+
 - [ ] ? try reduce install size (pkg size is ok) - rollup can bundle all except Google, sharp
 - try make main.ts import from the bundle file - then can make all 'dev' except Google, sharp
 
