@@ -7,6 +7,8 @@
 
 - [ ] test bash scripts on Linux - `ls -l` for Mac
 
+- [ ] test tslint ok
+
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
 https://eslint.org/docs/rules/no-unused-vars
 
