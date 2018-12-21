@@ -7,6 +7,12 @@
 
 - [ ] test bash scripts on Linux - `ls -l` for Mac
 
+- [ ] consider moving to `shx` - shell for nodeJs:
+https://www.npmjs.com/package/shx
+
+- [ ] ? state/result cache? consider using sqlLite for nodeJs:
+https://www.npmjs.com/package/websql
+
 - [ ] test tslint ok
 
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
