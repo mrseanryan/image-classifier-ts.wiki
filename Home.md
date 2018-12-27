@@ -5,6 +5,8 @@
 ---
 ## tech
 
+- [ ] ! test new install - need change `preinstall` to `prepublish` ?
+
 - [ ] test bash scripts on Linux - `ls -l` for Mac
 
 - [ ] consider moving to `shx` - shell for nodeJs:
