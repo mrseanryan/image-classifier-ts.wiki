@@ -32,7 +32,7 @@ https://eslint.org/docs/rules/no-unused-vars
 - [x] hide/move detailed output -verbose via IOutputter
 - n/a ~~to logfile - log4net like auto new files per day~~
 
-- [ ] try move to `exif-reader` as is MIT - see https://github.com/lovell/sharp
+- [ ] try move to `exif-reader` as is MIT - see https://www.npmjs.com/package/exif-reader
 
 - [ ] try yargs parser
 
