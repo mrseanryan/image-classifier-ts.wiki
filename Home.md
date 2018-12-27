@@ -5,7 +5,7 @@
 ---
 ## tech
 
-- [ ] ! test new install - need change `preinstall` to `prepublish` ?
+- [x] ! test new install - fix `preinstall` on newly downloaded repo
 
 - [ ] test bash scripts on Linux - `ls -l` for Mac
 
