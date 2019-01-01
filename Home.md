@@ -32,9 +32,9 @@ https://eslint.org/docs/rules/no-unused-vars
 - [x] hide/move detailed output -verbose via IOutputter
 - n/a ~~to logfile - log4net like auto new files per day~~
 
-- [ ] try move to `exif-reader` as is MIT - see https://www.npmjs.com/package/exif-reader
+- n/a - quality is not as good (ref: chocolate-bars) ~~try move to `exif-reader` as is MIT - see https://www.npmjs.com/package/exif-reader~~
 
-- [ ] try yargs parser
+- [ ] ? try yargs parser
 
 - [ ] ? try snyk - vulnerability scanner
 https://snyk.io/test/github/inversify/InversifyJS
