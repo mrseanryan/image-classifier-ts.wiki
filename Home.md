@@ -6,6 +6,7 @@
 ## tech
 
 - [x] ! test new install - fix `preinstall` on newly downloaded repo
+- [x] test tslint ok
 
 - [ ] test bash scripts on Linux - `ls -l` for Mac
 
@@ -15,8 +16,6 @@ https://www.npmjs.com/package/shx
 - [ ] ? state/result cache? consider using sqlLite for nodeJs:
 https://www.npmjs.com/package/websql
 
-- [ ] test tslint ok
-
 - [ ] add dead code tslint - also in tslint ban, tslint-folders
 https://eslint.org/docs/rules/no-unused-vars
 
@@ -25,7 +24,7 @@ https://eslint.org/docs/rules/no-unused-vars
 
 - [ ] ? merge greenkeeper branches, re-yarn
 
-- [ ] ?reduce dependencies by relying on rollup - but could be fragile, hard to test...
+- [ ] ? reduce dependencies by relying on rollup - but could be fragile, hard to test... - move to webpack?
 
 - [ ] (BREAKING CHANGE) use same ENV var for the Vision API as the GeoCoding - then is simpler to setup
 
