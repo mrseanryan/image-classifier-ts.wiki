@@ -8,9 +8,9 @@
 - [x] ! test new install - fix `preinstall` on newly downloaded repo
 - [x] test tslint ok
 
-- [ ] test bash scripts on Linux - `ls -l` for Mac
+- [x] test bash scripts on Linux - `ls -l` for Mac
 
-- [ ] consider moving to `shx` - shell for nodeJs:
+- [ ] ? consider moving to `shx` - shell for nodeJs:
 https://www.npmjs.com/package/shx
 
 - [ ] ? state/result cache? consider using sqlLite for nodeJs:
