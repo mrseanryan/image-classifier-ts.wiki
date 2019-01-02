@@ -61,6 +61,8 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] fix: in dryRun, the classifyAndMove phase always returns result count of 0 (important for use as library)
 
+- [ ] add -geocodeOnly option, so no phase 2
+
 - [ ] add -parallel for performance - parallelize calls to geo, vision api
 
 - [ ] add other image formats - especially TIFF, PNG
