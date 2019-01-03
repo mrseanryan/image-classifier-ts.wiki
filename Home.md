@@ -68,6 +68,8 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] add other image formats - especially TIFF, PNG (can have exif)
 
+- [ ] expose resize threshold in MB - cli + lib
+
 ---
 ## image quality filter
 
