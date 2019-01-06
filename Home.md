@@ -66,9 +66,11 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [ ] add -parallel for performance - parallelize calls to geo, vision api
 
-- [ ] add other image formats - especially TIFF, PNG (can have exif)
+- [x] add image format - PNG
 
-- [ ] expose resize threshold in MB - cli + lib
+- [ ] add image format - TIFF (include exif)
+
+- [ ] ? expose resize threshold in MB - cli + lib
 
 ---
 ## image quality filter
