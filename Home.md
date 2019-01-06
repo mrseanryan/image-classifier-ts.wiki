@@ -68,7 +68,7 @@ https://snyk.io/test/github/inversify/InversifyJS
 
 - [x] add image format - PNG
 
-- [ ] add image format - TIFF (include exif)
+- [ ] add image format - TIFF (include exif) - try to keep 'ColorSpace' equivalent (so can see sRGB)
 
 - [ ] ? expose resize threshold in MB - cli + lib
 
